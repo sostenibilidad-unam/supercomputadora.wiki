@@ -15,8 +15,11 @@ Unas ligas útiles para la actualización:
 
 Tras la actualización, antes de reiniciar, activar non-free en los repos para instalar
 
-    firmware-bnx2x
-
+````
+    sed -i 's/main/main non-free/g' /etc/apt/sources.list
+    apt-get update
+    apt-get install firmware-bnx2x
+````
 Eso o dejar en algún lado este paquete:
 
 http://cdimage.debian.org/cdimage/unofficial/non-free/firmware/stretch/20180714/
